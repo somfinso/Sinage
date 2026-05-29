@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block start %}    
+
+<div class="container mt-5">
+    <form class="col-6 mx-auto card shadow-lg p-3 mb-5 bg-body rounded">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Receipe Name</label>
+    <input type="text" class="form-control">
+   
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Receipe Description</label>
+    <textarea class="form-control" id="exampleInputPassword1"></textarea>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Receipe image</label>
+    <input type="file" class="form-control" id="exampleInputPassword1">
+  </div>
+
+  
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
+    
+{% endblock %}  

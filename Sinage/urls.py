@@ -16,14 +16,18 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from Sinage import settings         
+from django.conf.urls.static import static
 from home.views import about, contact, home
-from vege.views import receipes
+from vege.views import receipes,link,delete_receipe
 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', home, name='home'),
     path('r/', receipes, name='btn'),
+    path('d/<id>/' , delete_receipe, name='delete' ),
     path('about/', about, name='about'),
-    path('contact/', contact, name='contact'), 
-]
+    path('contact/', contact, name='contact'),
+    path('link/', link, name='link'),
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
